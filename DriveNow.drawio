@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="11">
+<mxfile host="app.diagrams.net" pages="12">
   <diagram name="1-ERD-1-Staff" id="vR0lDz7ETAOlfpz6m0Ij">
     <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -2701,6 +2701,278 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1280" y="794" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="r6zJpiUyx1uQaKNcfoY_" name="2-Schema-3">
+    <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nm" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=1;whiteSpace=nowrap;" value="Mohammed Hossam Elden Mohammed Sharaf&lt;br&gt;Group #2 .NET | Mon &amp;amp; Thu @ 7 PM" vertex="1">
+          <mxGeometry height="30" width="260" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="cu" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CUSTOMER" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_em" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Email&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_st" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Street&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="280" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_ci" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;City&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="380" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_go" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Governorate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="480" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_rd" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RegistrationDate&lt;/b&gt;&lt;br&gt;NN DF:today" vertex="1">
+          <mxGeometry height="40" width="120" x="580" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cu_ty" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CustomerType&lt;/b&gt;&lt;br&gt;NN CK:Individual|Corporate" vertex="1">
+          <mxGeometry height="40" width="170" x="700" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cp" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CUSTOMER_PHONE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="cp_cu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="cp_ph" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;Phone&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp" edge="1" parent="1" source="cp_cu" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" target="cu_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="234" />
+              <mxPoint x="40" y="132" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="in" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="INDIVIDUAL" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="in_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_fn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FullName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_bd" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;BirthDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="280" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_nid" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;NationalID&lt;/b&gt;&lt;br&gt;NULL UQ CK:14 digits" vertex="1">
+          <mxGeometry height="40" width="150" x="380" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_pp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PassportNo&lt;/b&gt;&lt;br&gt;NULL UQ" vertex="1">
+          <mxGeometry height="40" width="110" x="530" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_ln" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LicenseNo&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="110" x="640" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_ic" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;IssuingCountry&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="750" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_le" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LicenseExpiry&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="860" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="in_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: exactly one of NationalID / PassportNo is NN" vertex="1">
+          <mxGeometry height="18" width="360" x="180" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in" edge="1" parent="1" source="in_id" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="cu_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="334" />
+              <mxPoint x="30" y="116" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="co" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CORPORATE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="co_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="co_cn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CompanyName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="120" x="170" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="co_tx" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;TaxRegNo&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="110" x="290" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="co_cp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ContactPerson&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="120" x="400" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="co_cl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CreditLimit&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;=0" vertex="1">
+          <mxGeometry height="40" width="110" x="520" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="e_co" edge="1" parent="1" source="co_id" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cu_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="20" y="444" />
+              <mxPoint x="20" y="124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ad" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="AUTHORIZED_DRIVER" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_cu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_no" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;DriverNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="90" x="170" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_nm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Name&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="260" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_ln" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LicenseNo&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="360" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_le" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LicenseExpiry&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="460" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_ph" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Phone&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="570" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_ind" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;IndividualNo&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="120" x="670" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="ad_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="FK CustomerNo to CORPORATE: ON DELETE CASCADE" vertex="1">
+          <mxGeometry height="18" width="360" x="60" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="e_adc" edge="1" parent="1" source="ad_cu" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" target="co_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="45" y="554" />
+              <mxPoint x="45" y="456" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_adi" edge="1" parent="1" source="ad_ind" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="in_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="554" />
+              <mxPoint x="830" y="385" />
+              <mxPoint x="115" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bl" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="BLACKLIST_ENTRY" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="bl_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;BlacklistID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="bl_cu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CustomerNo&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="bl_rs" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Reason&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="120" x="280" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="bl_dt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;BlacklistDate&lt;/b&gt;&lt;br&gt;NN DF:today" vertex="1">
+          <mxGeometry height="40" width="120" x="400" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="bl_by" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;DecidedBy&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="520" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="x_emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="EMPLOYEE.EmployeeID" vertex="1">
+          <mxGeometry height="30" width="160" x="760" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="e_blc" edge="1" parent="1" source="bl_cu" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.1;entryDx=0;entryDy=0;" target="cu_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="700" />
+              <mxPoint x="10" y="700" />
+              <mxPoint x="10" y="108" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_blb" edge="1" parent="1" source="bl_by" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_emp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="LOYALTY_TXN" vertex="1">
+          <mxGeometry height="22" width="200" x="900" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;TxnID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="900" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_cu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CustomerNo&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="1010" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_dt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;TxnDate&lt;/b&gt;&lt;br&gt;NN DF:today" vertex="1">
+          <mxGeometry height="40" width="100" x="1120" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_pt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Points&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="90" x="1220" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_ty" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;TxnType&lt;/b&gt;&lt;br&gt;NN CK:Earned|Redeemed" vertex="1">
+          <mxGeometry height="40" width="150" x="1310" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RentalID&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="1460" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="x_rent" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="RENTAL.RentalID" vertex="1">
+          <mxGeometry height="30" width="160" x="1430" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ltc" edge="1" parent="1" source="lt_cu" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" target="in_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1065" y="300" />
+              <mxPoint x="159" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ltr" edge="1" parent="1" source="lt_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="x_rent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cd" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CORPORATE_DISCOUNT" vertex="1">
+          <mxGeometry height="22" width="200" x="900" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_cu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CustomerNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="900" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_cat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CategoryID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="1010" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_sd" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;StartDate&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="1120" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_ed" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;EndDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="1220" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_pc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;DiscountPct&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0 AND &amp;lt;=50" vertex="1">
+          <mxGeometry height="40" width="150" x="1320" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cd_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: EndDate &amp;gt; StartDate" vertex="1">
+          <mxGeometry height="18" width="200" x="1180" y="628" as="geometry" />
+        </mxCell>
+        <mxCell id="x_cat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="CATEGORY.CategoryID" vertex="1">
+          <mxGeometry height="30" width="160" x="1150" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cdc" edge="1" parent="1" source="cd_cu" style="edgeStyle=none;jumpStyle=arc;jumpSize=8;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.8;entryY=1;entryDx=0;entryDy=0;" target="co_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="604" />
+              <mxPoint x="870" y="490" />
+              <mxPoint x="148" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cdt" edge="1" parent="1" source="cd_cat" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_cat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1065" y="685" />
             </Array>
           </mxGeometry>
         </mxCell>
