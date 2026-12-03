@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="10">
+<mxfile host="app.diagrams.net" pages="11">
   <diagram name="1-ERD-1-Staff" id="vR0lDz7ETAOlfpz6m0Ij">
     <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -2206,7 +2206,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="TE-SnXWVsrkJfFHqY5Dr" name="2-Schema-1">
-    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2432,6 +2432,275 @@
             <Array as="points">
               <mxPoint x="320" y="612" />
               <mxPoint x="148" y="612" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="-6yZLGIqFvFwYvKjryGI" name="2-Schema-2">
+    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nm" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=1;whiteSpace=nowrap;" value="Mohammed Hossam Elden Mohammed Sharaf&lt;br&gt;Group #2 .NET | Mon &amp;amp; Thu @ 7 PM" vertex="1">
+          <mxGeometry height="30" width="260" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="cat" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CATEGORY" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CategoryID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cat_name" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Name&lt;/b&gt;&lt;br&gt;NN UQ CK:Economy|&lt;wbr&gt;Compact|&lt;wbr&gt;SUV|&lt;wbr&gt;Luxury|&lt;wbr&gt;Van" vertex="1">
+          <mxGeometry height="40" width="200" x="170" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cr" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="CATEGORY_RATE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;RateID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_cat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CategoryID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_rate" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;DailyRate&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_from" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ValidFrom&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_to" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ValidTo&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="UQ(CategoryID, ValidFrom)" vertex="1">
+          <mxGeometry height="18" width="320" x="60" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="cr_r2" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: ValidTo &amp;gt; ValidFrom" vertex="1">
+          <mxGeometry height="18" width="320" x="60" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cr" edge="1" parent="1" source="cr_cat" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="cat_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="165" />
+              <mxPoint x="137" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vm" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="VEHICLE_MODEL" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;ModelID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_manu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Manufacturer&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_name" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ModelName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_year" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Year&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_seats" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Seats&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_trans" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Transmission&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="570" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_fuel" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FuelType&lt;/b&gt;&lt;br&gt;NN CK:Petrol|&lt;wbr&gt;Diesel|&lt;wbr&gt;Hybrid|&lt;wbr&gt;Electric" vertex="1">
+          <mxGeometry height="40" width="180" x="670" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="vm_cat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CategoryID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="850" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vm" edge="1" parent="1" source="vm_cat" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cat_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="300" />
+              <mxPoint x="40" y="300" />
+              <mxPoint x="40" y="124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vh" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="VEHICLE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;VehicleID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="110" x="60" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_vin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;VIN&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="56" width="100" x="170" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_plate" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PlateNo&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="56" width="100" x="270" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_color" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Color&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="100" x="370" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_odo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Odometer&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;=0" vertex="1">
+          <mxGeometry height="56" width="100" x="470" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_pdate" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PurchaseDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="100" x="570" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_price" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PurchasePrice&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="56" width="100" x="670" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_status" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Status&lt;/b&gt;&lt;br&gt;NN DF:&#39;Available&#39; CK:Available|&lt;wbr&gt;Rented|&lt;wbr&gt;Under Maintenance|&lt;wbr&gt;Retired" vertex="1">
+          <mxGeometry height="56" width="200" x="770" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_own" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;OwnDailyRate&lt;/b&gt;&lt;br&gt;NULL CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="56" width="100" x="970" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_model" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ModelID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="100" x="1070" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="vh_branch" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;HomeBranchCode&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="120" x="1170" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="x_branch" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="BRANCH.BranchCode" vertex="1">
+          <mxGeometry height="30" width="160" x="1380" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vhm" edge="1" parent="1" source="vh_model" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="vm_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1120" y="390" />
+              <mxPoint x="137" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vhb" edge="1" parent="1" source="vh_branch" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_branch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gps" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="GPS_DEVICE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;SerialNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_manu" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Manufacturer&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_sim" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;SimNumber&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_veh" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;VehicleID&lt;/b&gt;&lt;br&gt;NULL UQ" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_inst" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;InstallDate&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="gps_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: VehicleID and InstallDate are both NULL or both NN" vertex="1">
+          <mxGeometry height="18" width="400" x="60" y="578" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gps" edge="1" parent="1" source="gps_veh" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="vh_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="497" />
+              <mxPoint x="137" y="497" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sl" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="STATUS_LOG" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;LogID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="110" x="60" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_veh" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;VehicleID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="100" x="170" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_old" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;OldStatus&lt;/b&gt;&lt;br&gt;NN CK:same values as VEHICLE.Status" vertex="1">
+          <mxGeometry height="56" width="150" x="270" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_new" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;NewStatus&lt;/b&gt;&lt;br&gt;NN CK:same values as VEHICLE.Status" vertex="1">
+          <mxGeometry height="56" width="150" x="420" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_at" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ChangedAt&lt;/b&gt;&lt;br&gt;NN DF:now" vertex="1">
+          <mxGeometry height="56" width="100" x="570" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_by" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ChangedBy&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="100" x="670" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="sl_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: OldStatus &amp;lt;&amp;gt; NewStatus" vertex="1">
+          <mxGeometry height="18" width="320" x="60" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="x_emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="EMPLOYEE.EmployeeID" vertex="1">
+          <mxGeometry height="30" width="160" x="1200" y="657" as="geometry" />
+        </mxCell>
+        <mxCell id="e_slv" edge="1" parent="1" source="sl_veh" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vh_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="607" />
+              <mxPoint x="40" y="607" />
+              <mxPoint x="40" y="452" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_slb" edge="1" parent="1" source="sl_by" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_emp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="TRANSFER" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;TransferID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_veh" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;VehicleID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_from" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FromBranch&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_to" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ToBranch&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_date" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;TransferDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_odo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;OdometerReading&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;=0" vertex="1">
+          <mxGeometry height="40" width="120" x="570" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_drv" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;DriverID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="690" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="tr_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: FromBranch &amp;lt;&amp;gt; ToBranch" vertex="1">
+          <mxGeometry height="18" width="320" x="60" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="e_trv" edge="1" parent="1" source="tr_veh" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" target="vh_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="737" />
+              <mxPoint x="30" y="737" />
+              <mxPoint x="30" y="463" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_trf" edge="1" parent="1" source="tr_from" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.6;entryY=1;entryDx=0;entryDy=0;" target="x_branch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="845" />
+              <mxPoint x="1476" y="845" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_trt" edge="1" parent="1" source="tr_to" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" target="x_branch">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="835" />
+              <mxPoint x="1428" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_trd" edge="1" parent="1" source="tr_drv" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x_emp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280" y="794" />
             </Array>
           </mxGeometry>
         </mxCell>
