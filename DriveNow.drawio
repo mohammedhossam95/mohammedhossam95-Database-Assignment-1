@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="9">
+<mxfile host="app.diagrams.net" pages="10">
   <diagram name="1-ERD-1-Staff" id="vR0lDz7ETAOlfpz6m0Ij">
     <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -1994,7 +1994,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="HkYu6UplcSkW8Ss5dWl3" name="1-ERD-9-Maintenance">
-    <mxGraphModel dx="1222" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2201,6 +2201,239 @@
         </mxCell>
         <mxCell id="c70" edge="1" parent="1" source="c9" style="endArrow=none;startArrow=none;html=1;rounded=0;edgeStyle=none;" target="c69">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="TE-SnXWVsrkJfFHqY5Dr" name="2-Schema-1">
+    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nm" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=1;whiteSpace=nowrap;" value="Mohammed Hossam Elden Mohammed Sharaf&lt;br&gt;Group #2 .NET | Mon &amp;amp; Thu @ 7 PM" vertex="1">
+          <mxGeometry height="30" width="260" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="course" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="COURSE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="course_code" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;CourseCode&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="course_title" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Title&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="course_hours" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Hours&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="110" x="280" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="course_mand" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;IsMandatory&lt;/b&gt;&lt;br&gt;NN DF:0" vertex="1">
+          <mxGeometry height="40" width="110" x="390" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="bp" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="BRANCH_PHONE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="bp_code" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;BranchCode&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="bp_phone" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;Phone&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="214" as="geometry" />
+        </mxCell>
+        <mxCell id="ra" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="RENTAL_AGENT" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="ra_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;EmployeeID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="ra_comm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CommissionRate&lt;/b&gt;&lt;br&gt;NN CK:0-15" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="me" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="MECHANIC" vertex="1">
+          <mxGeometry height="22" width="200" x="400" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="me_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;EmployeeID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="400" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="me_spec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Specialization&lt;/b&gt;&lt;br&gt;NN CK:Engine|&lt;wbr&gt;Electrical|&lt;wbr&gt;Body|&lt;wbr&gt;General" vertex="1">
+          <mxGeometry height="40" width="140" x="510" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="me_cert" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CertificationLevel&lt;/b&gt;&lt;br&gt;NN CK:1-5" vertex="1">
+          <mxGeometry height="40" width="120" x="650" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="emp" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="EMPLOYEE" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;EmployeeID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_nid" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;NationalID&lt;/b&gt;&lt;br&gt;NN UQ CK:14 digits" vertex="1">
+          <mxGeometry height="40" width="130" x="170" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_first" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FirstName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="300" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_mid" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;MiddleName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="400" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_last" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;LastName&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="500" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_birth" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;BirthDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="600" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_hire" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;HireDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="700" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_sal" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Salary&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="100" x="800" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_mail" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Email&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="100" x="900" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_branch" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;BranchCode&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="1000" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_sup" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;SupervisorID&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="1100" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_rule" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: HireDate &amp;gt;= BirthDate + 21 years" vertex="1">
+          <mxGeometry height="18" width="300" x="180" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sup" edge="1" parent="1" source="emp_sup" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="emp_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="280" />
+              <mxPoint x="40" y="280" />
+              <mxPoint x="40" y="334" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="br" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="BRANCH" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="br_code" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;BranchCode&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_name" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Name&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_street" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Street&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_city" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;City&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_gov" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Governorate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_open" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;OpeningTime&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="570" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_close" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ClosingTime&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="670" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Is24Hours&lt;/b&gt;&lt;br&gt;NN DF:0" vertex="1">
+          <mxGeometry height="40" width="100" x="770" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_mgr" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ManagerID&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="100" x="870" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_mstart" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ManagerStartDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="130" x="970" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="br_rule" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: Is24Hours = 1 OR (OpeningTime NN AND ClosingTime NN)" vertex="1">
+          <mxGeometry height="18" width="400" x="180" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bp" edge="1" parent="1" source="bp_code" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" target="br_code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="45" y="234" />
+              <mxPoint x="45" y="154" />
+              <mxPoint x="93" y="154" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_empbr" edge="1" parent="1" source="emp_branch" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="br_code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="175" />
+              <mxPoint x="137" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mgr" edge="1" parent="1" source="br_mgr" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="emp_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="270" />
+              <mxPoint x="30" y="270" />
+              <mxPoint x="30" y="326" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ra" edge="1" parent="1" source="ra_id" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" target="emp_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="45" y="454" />
+              <mxPoint x="45" y="364" />
+              <mxPoint x="93" y="364" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_me" edge="1" parent="1" source="me_id" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.9;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=1;entryDx=0;entryDy=0;" target="emp_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="499" y="395" />
+              <mxPoint x="137" y="395" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="en" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="ENROLLMENT" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="en_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;EnrollmentID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;EmployeeID&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_course" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;CourseCode&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_att" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;AttemptNo&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_date" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;EnrollDate&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="470" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_fin" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FinishDate&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="570" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_score" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Score&lt;/b&gt;&lt;br&gt;NULL CK:0-100" vertex="1">
+          <mxGeometry height="40" width="100" x="670" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_res" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Result&lt;/b&gt;&lt;br&gt;NULL CK:Pass|Fail" vertex="1">
+          <mxGeometry height="40" width="100" x="770" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="en_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="UQ(EmployeeID, CourseCode, AttemptNo)" vertex="1">
+          <mxGeometry height="18" width="250" x="60" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="en_r2" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: FinishDate &amp;gt;= EnrollDate" vertex="1">
+          <mxGeometry height="18" width="250" x="60" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="e_enemp" edge="1" parent="1" source="en_emp" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;" target="emp_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="490" />
+              <mxPoint x="20" y="490" />
+              <mxPoint x="20" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_encourse" edge="1" parent="1" source="en_course" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" target="course_code">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="612" />
+              <mxPoint x="148" y="612" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
