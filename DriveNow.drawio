@@ -1157,7 +1157,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="MFfR_6gjc80_6YfoUlLr" name="1-ERD-6-Rental">
-    <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1531,6 +1531,12 @@
           <mxGeometry height="36" width="106" x="1477" y="962" as="geometry" />
         </mxCell>
         <mxCell id="c126" edge="1" parent="1" source="c119" style="endArrow=none;startArrow=none;html=1;rounded=0;edgeStyle=none;" target="c125">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_ch" parent="1" style="ellipse;whiteSpace=wrap;html=1;align=center;" value="Channel" vertex="1">
+          <mxGeometry height="36" width="106" x="60" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="c_che" edge="1" parent="1" source="c10" style="endArrow=none;startArrow=none;html=1;rounded=0;edgeStyle=none;" target="c_ch">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
