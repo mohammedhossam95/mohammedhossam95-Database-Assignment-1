@@ -3410,6 +3410,57 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="py" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="PAYMENT" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="py_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;PaymentID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="56" width="110" x="60" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_am" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Amount&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="56" width="100" x="170" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_pa" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PaidAt&lt;/b&gt;&lt;br&gt;NN DF:now" vertex="1">
+          <mxGeometry height="56" width="100" x="270" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_pt" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;PaymentType&lt;/b&gt;&lt;br&gt;NN CK:Deposit|Final|&lt;br&gt;Damage|LateFee|Fine" vertex="1">
+          <mxGeometry height="56" width="150" x="370" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_me" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Method&lt;/b&gt;&lt;br&gt;NN CK:Cash|Card|BankTransfer" vertex="1">
+          <mxGeometry height="56" width="170" x="520" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_tx" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;TxnRef&lt;/b&gt;&lt;br&gt;NULL UQ" vertex="1">
+          <mxGeometry height="56" width="100" x="690" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_inv" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;InvoiceNo&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="56" width="100" x="790" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RentalNo&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="56" width="100" x="890" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="py_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: exactly one of RentalNo / InvoiceNo is NN" vertex="1">
+          <mxGeometry height="18" width="400" x="60" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="py_r2" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="CK: Method = &#39;Cash&#39; means TxnRef is NULL, otherwise TxnRef is NN" vertex="1">
+          <mxGeometry height="18" width="420" x="60" y="802" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pyr" edge="1" parent="1" source="py_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_rent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="752" />
+              <mxPoint x="1020" y="170" />
+              <mxPoint x="680" y="170" />
+              <mxPoint x="680" y="224" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pyi" edge="1" parent="1" source="py_inv" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.4545;entryY=1;entryDx=0;entryDy=0;" target="iv_id">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="840" />
+              <mxPoint x="1050" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
