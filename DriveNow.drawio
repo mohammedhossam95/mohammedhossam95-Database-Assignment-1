@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="14">
+<mxfile host="app.diagrams.net" pages="15">
   <diagram name="1-ERD-1-Staff" id="vR0lDz7ETAOlfpz6m0Ij">
     <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -3458,6 +3458,135 @@
             <Array as="points">
               <mxPoint x="840" y="840" />
               <mxPoint x="1050" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="6hXVFQcOBuf5g_ERszDb" name="2-Schema-6">
+    <mxGraphModel dx="2107" dy="1159" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nm" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=1;whiteSpace=nowrap;" value="Mohammed Hossam Elden Mohammed Sharaf&lt;br&gt;Group #2 .NET | Mon &amp;amp; Thu @ 7 PM" vertex="1">
+          <mxGeometry height="30" width="260" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="dr" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="DAMAGE_REPORT" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;RentalNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_no" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;ReportNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_ds" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Description&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_sv" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Severity&lt;/b&gt;&lt;br&gt;NN CK:Minor|Moderate|Severe" vertex="1">
+          <mxGeometry height="40" width="190" x="370" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_ec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;EstRepairCost&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;=0" vertex="1">
+          <mxGeometry height="40" width="120" x="560" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="dr_by" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ReportedBy&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="680" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="x_rent" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="RENTAL.RentalNo" vertex="1">
+          <mxGeometry height="30" width="160" x="900" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="x_emp" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fontSize=11;" value="EMPLOYEE.EmployeeID" vertex="1">
+          <mxGeometry height="30" width="160" x="650" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="e_drr" edge="1" parent="1" source="dr_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="x_rent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="170" />
+              <mxPoint x="980" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_drb" edge="1" parent="1" source="dr_by" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x_emp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dp" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="DAMAGE_PHOTO" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;RentalNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_no" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;ReportNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_url" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;PhotoURL&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="150" x="270" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="dp_r1" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="FK (RentalNo, ReportNo) to DAMAGE_REPORT: ON DELETE CASCADE" vertex="1">
+          <mxGeometry height="18" width="420" x="60" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dp" edge="1" parent="1" source="dp_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dr_rn">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="40" y="244" />
+              <mxPoint x="40" y="124" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vi" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="VIOLATION" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;ViolationNo&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_at" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;ViolationAt&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="170" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_lo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Location&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="280" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_ty" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Type&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="380" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_fa" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;FineAmount&lt;/b&gt;&lt;br&gt;NN CK:&amp;gt;0" vertex="1">
+          <mxGeometry height="40" width="110" x="480" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="vi_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RentalNo&lt;/b&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="100" x="590" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vir" edge="1" parent="1" source="vi_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="x_rent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="364" />
+              <mxPoint x="800" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fb" parent="1" style="text;html=1;align=left;verticalAlign=bottom;fontSize=13;fontStyle=1;" value="FEEDBACK" vertex="1">
+          <mxGeometry height="22" width="200" x="60" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_id" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;u&gt;&lt;b&gt;FeedbackID&lt;/b&gt;&lt;/u&gt;&lt;br&gt;NN" vertex="1">
+          <mxGeometry height="40" width="110" x="60" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_rn" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;RentalNo&lt;/b&gt;&lt;br&gt;NN UQ" vertex="1">
+          <mxGeometry height="40" width="100" x="170" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_ra" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Rating&lt;/b&gt;&lt;br&gt;NN CK:1-5" vertex="1">
+          <mxGeometry height="40" width="100" x="270" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_cm" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;Comment&lt;/b&gt;&lt;br&gt;NULL" vertex="1">
+          <mxGeometry height="40" width="100" x="370" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_sa" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;b&gt;SubmittedAt&lt;/b&gt;&lt;br&gt;NN DF:today" vertex="1">
+          <mxGeometry height="40" width="120" x="470" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fbr" edge="1" parent="1" source="fb_rn" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="x_rent">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="530" />
+              <mxPoint x="980" y="530" />
             </Array>
           </mxGeometry>
         </mxCell>
