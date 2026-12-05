@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="17">
+<mxfile host="app.diagrams.net" pages="18">
   <diagram name="1-ERD-1-Staff" id="vR0lDz7ETAOlfpz6m0Ij">
     <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -4222,6 +4222,230 @@
         </mxCell>
         <mxCell id="a24_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="All money is in EGP, so no currency column is stored." vertex="1">
           <mxGeometry height="30" width="670" x="950" y="924" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LmwaOT3J8MHD9LpZ1KP3" name="4-Business-Rules">
+    <mxGraphModel dx="1940" dy="1156" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nm" parent="1" style="text;html=1;align=left;verticalAlign=top;fontSize=11;fontStyle=1;whiteSpace=nowrap;" value="Mohammed Hossam Elden Mohammed Sharaf&lt;br&gt;Group #2 .NET | Mon &amp;amp; Thu @ 7 PM" vertex="1">
+          <mxGeometry height="30" width="260" x="20" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="pt" parent="1" style="text;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;" value="Business Rules Beyond Constraints" vertex="1">
+          <mxGeometry height="24" width="400" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;fontStyle=1;fillColor=#f5f5f5;" value="#" vertex="1">
+          <mxGeometry height="28" width="40" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;fontStyle=1;fillColor=#f5f5f5;" value="SRS section" vertex="1">
+          <mxGeometry height="28" width="80" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;fontStyle=1;fillColor=#f5f5f5;" value="Business rule" vertex="1">
+          <mxGeometry height="28" width="320" x="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;fontStyle=1;fillColor=#f5f5f5;" value="Why constraints are not enough" vertex="1">
+          <mxGeometry height="28" width="440" x="480" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;fontStyle=1;fillColor=#f5f5f5;" value="How to enforce it" vertex="1">
+          <mxGeometry height="28" width="550" x="920" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="1" vertex="1">
+          <mxGeometry height="54" width="40" x="40" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.1" vertex="1">
+          <mxGeometry height="54" width="80" x="80" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A person cannot be both a rental agent and a mechanic." vertex="1">
+          <mxGeometry height="54" width="320" x="160" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Agents and mechanics are rows in two different tables (RENTAL_AGENT, MECHANIC). A CHECK can only see one row of one table, so it cannot look into the other table." vertex="1">
+          <mxGeometry height="54" width="440" x="480" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r1_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT/UPDATE of RENTAL_AGENT and MECHANIC: if the EmployeeID already exists in the other table, reject the row." vertex="1">
+          <mxGeometry height="54" width="550" x="920" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="2" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.3" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Every vehicle status change must be traced to an employee and a time." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="No constraint can create a new row automatically. A plain UPDATE on VEHICLE.Status would leave no trace in STATUS_LOG." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r2_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on UPDATE of VEHICLE.Status inserts a STATUS_LOG row (old status, new status, employee, now). The application sends the employee ID with every status change." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="3" vertex="1">
+          <mxGeometry height="54" width="40" x="40" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.3" vertex="1">
+          <mxGeometry height="54" width="80" x="80" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The validity periods of the daily rates of one category must not overlap." vertex="1">
+          <mxGeometry height="54" width="320" x="160" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Overlap compares the new row with other rows of the same category. CHECK works on one row only, and UQ(CategoryID, ValidFrom) only stops equal start dates." vertex="1">
+          <mxGeometry height="54" width="440" x="480" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="r3_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT/UPDATE of CATEGORY_RATE: reject if another row of the same category has a period that overlaps the new one, and close the old rate (set ValidTo)." vertex="1">
+          <mxGeometry height="54" width="550" x="920" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="4" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.6 / 8" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A vehicle must be transferred from the branch it is currently in, never to the same branch." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="FromBranch &amp;lt;&amp;gt; ToBranch is a CHECK, but the current branch is the ToBranch of the latest TRANSFER (another row), so a CHECK cannot read it." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="r4_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of TRANSFER: find the vehicle&#39;s current branch (latest transfer or home branch) and reject if FromBranch is different or ToBranch is the same." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="5" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.7" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Only a branch manager can blacklist a customer." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="DecidedBy is an FK to EMPLOYEE, so any employee is accepted. Being a manager is stored in another table (BRANCH.ManagerID)." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="r5_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of BLACKLIST_ENTRY: reject unless DecidedBy exists in BRANCH.ManagerID. The application also hides the action from other roles." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="r6_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="6" vertex="1">
+          <mxGeometry height="54" width="40" x="40" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="r6_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.7" vertex="1">
+          <mxGeometry height="54" width="80" x="80" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="r6_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A blacklisted customer cannot book again." vertex="1">
+          <mxGeometry height="54" width="320" x="160" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="r6_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The rule lives in BLACKLIST_ENTRY, but the row being inserted is in RESERVATION or RENTAL. Constraints cannot check a different table this way." vertex="1">
+          <mxGeometry height="54" width="440" x="480" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="r6_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger (or stored procedure for booking) on INSERT of RESERVATION and RENTAL: reject if the customer has a row in BLACKLIST_ENTRY." vertex="1">
+          <mxGeometry height="54" width="550" x="920" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="r7_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="r7_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.9" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="r7_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A promo code can be used only within its validity period and at most MaxUses times." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="r7_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The number of uses is a COUNT over RESERVATION rows, and the dates are in PROMO_CODE. A CHECK cannot count rows or read another table." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="r7_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of RESERVATION with a PromoCode: reject if MadeAt is outside ValidFrom to ValidTo, or if the code was already used MaxUses times." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="r8_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="8" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="r8_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.10" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="r8_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Redeemed points cannot be more than the customer&#39;s balance, and the tier must always be correct." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="r8_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The balance is a SUM over all LOYALTY_TXN rows of the customer. A CHECK sees one row only. The tier is derived, so it is not stored." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="r8_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of LOYALTY_TXN (Redeemed): reject if points &amp;gt; current balance. The tier is calculated in a view or function from the balance, never typed by hand." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="r9_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="9" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="r9_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.12" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="r9_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A corporate rental must name a main driver, and an individual rental must not." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="r9_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Whether the customer is corporate is stored in CUSTOMER.CustomerType, not in RENTAL. A CHECK on RENTAL cannot read CUSTOMER." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="r9_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT/UPDATE of RENTAL: read the customer&#39;s type, then require MainDriverNo for Corporate and require it to be NULL for Individual." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="r10_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="10" vertex="1">
+          <mxGeometry height="54" width="40" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r10_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.12" vertex="1">
+          <mxGeometry height="54" width="80" x="80" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r10_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A vehicle cannot be in two open rentals at the same time, and it must be Available to be rented." vertex="1">
+          <mxGeometry height="54" width="320" x="160" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r10_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="This compares the new rental with other RENTAL rows of the same vehicle, and reads VEHICLE.Status. Constraints cannot do either." vertex="1">
+          <mxGeometry height="54" width="440" x="480" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r10_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Stored procedure for check-out: check the vehicle is Available and has no rental without ActualReturnAt, insert the rental, then set the status to Rented (logged by the status trigger)." vertex="1">
+          <mxGeometry height="54" width="550" x="920" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r11_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="11" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="r11_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.14" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="r11_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The damage report must be written by the agent who received the car back." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="r11_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="ReportedBy is in DAMAGE_REPORT and ReceivedBy is in RENTAL. An FK only checks that the employee exists, not that it matches another table." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="r11_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of DAMAGE_REPORT: reject if ReportedBy is different from the RENTAL.ReceivedBy of the same rental." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="r12_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="12" vertex="1">
+          <mxGeometry height="40" width="40" x="40" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="r12_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.14" vertex="1">
+          <mxGeometry height="40" width="80" x="80" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="r12_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="A violation must happen during the rental it is matched to." vertex="1">
+          <mxGeometry height="40" width="320" x="160" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="r12_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The violation time is in VIOLATION, but PickupAt and ActualReturnAt are in RENTAL. A CHECK cannot compare columns of two tables." vertex="1">
+          <mxGeometry height="40" width="440" x="480" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="r12_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT/UPDATE of VIOLATION: reject if ViolationAt is not between the rental&#39;s PickupAt and ActualReturnAt." vertex="1">
+          <mxGeometry height="40" width="550" x="920" y="614" as="geometry" />
+        </mxCell>
+        <mxCell id="r13_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="13" vertex="1">
+          <mxGeometry height="54" width="40" x="40" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="r13_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;" value="7.16" vertex="1">
+          <mxGeometry height="54" width="80" x="80" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="r13_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The total of the payments for a rental or invoice must not be more than the amount due." vertex="1">
+          <mxGeometry height="54" width="320" x="160" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="r13_3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="The total paid is a SUM over many PAYMENT rows, and the amount due is calculated from rental, extras, insurance and fees. A CHECK cannot sum rows." vertex="1">
+          <mxGeometry height="54" width="440" x="480" y="654" as="geometry" />
+        </mxCell>
+        <mxCell id="r13_4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;verticalAlign=middle;align=left;spacingLeft=6;spacingRight=6;" value="Trigger on INSERT of PAYMENT (or a stored procedure for paying): add up the earlier payments and reject the new one if the total would go over the amount due." vertex="1">
+          <mxGeometry height="54" width="550" x="920" y="654" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
